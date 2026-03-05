@@ -1,0 +1,15 @@
+C:\Projets\FinancialTransactions\FinancialTransactions\bin\Debug\net10.0\FinancialTransactions.exe
+C:\Projets\FinancialTransactions\FinancialTransactions\bin\Debug\net10.0\FinancialTransactions.deps.json
+C:\Projets\FinancialTransactions\FinancialTransactions\bin\Debug\net10.0\FinancialTransactions.runtimeconfig.json
+C:\Projets\FinancialTransactions\FinancialTransactions\bin\Debug\net10.0\FinancialTransactions.dll
+C:\Projets\FinancialTransactions\FinancialTransactions\bin\Debug\net10.0\FinancialTransactions.pdb
+C:\Projets\FinancialTransactions\FinancialTransactions\obj\Debug\net10.0\FinancialTransactions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projets\FinancialTransactions\FinancialTransactions\obj\Debug\net10.0\FinancialTransactions.AssemblyInfoInputs.cache
+C:\Projets\FinancialTransactions\FinancialTransactions\obj\Debug\net10.0\FinancialTransactions.AssemblyInfo.cs
+C:\Projets\FinancialTransactions\FinancialTransactions\obj\Debug\net10.0\FinancialTransactions.csproj.CoreCompileInputs.cache
+C:\Projets\FinancialTransactions\FinancialTransactions\obj\Debug\net10.0\FinancialTransactions.dll
+C:\Projets\FinancialTransactions\FinancialTransactions\obj\Debug\net10.0\refint\FinancialTransactions.dll
+C:\Projets\FinancialTransactions\FinancialTransactions\obj\Debug\net10.0\FinancialTransactions.pdb
+C:\Projets\FinancialTransactions\FinancialTransactions\obj\Debug\net10.0\FinancialTransactions.genruntimeconfig.cache
+C:\Projets\FinancialTransactions\FinancialTransactions\obj\Debug\net10.0\ref\FinancialTransactions.dll
+C:\Projets\FinancialTransactions\FinancialTransactions\obj\Debug\net10.0\FinancialTransactions.sourcelink.json
